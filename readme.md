@@ -65,8 +65,8 @@ Here is the list of available roadmaps with more being actively worked upon.
 - [Product Manager Roadmap](https://roadmap.sh/product-manager)
 - [Engineering Manager Roadmap](https://roadmap.sh/engineering-manager)
 - [QA Roadmap](https://roadmap.sh/qa)
-- [Python Roadmap](https://roadmap.sh/python) 
-- [Python for Data Analysis Roadmap](https://roadmap.sh/python-data-analysis) 
+- [Python Roadmap](https://roadmap.sh/python)
+- [Python for Data Analysis Roadmap](https://roadmap.sh/python-data-analysis)
 - [Django Roadmap](https://roadmap.sh/django)
 - [Power BI Roadmap](https://roadmap.sh/power-bi)
 - [Software Architect Roadmap](https://roadmap.sh/software-architect)
@@ -148,39 +148,3 @@ Please consider sharing a post about [roadmap.sh](https://roadmap.sh) and the va
 ## Repository Structure
 
 This repository holds the content behind the roadmaps on [roadmap.sh](https://roadmap.sh).
-
-```
-roadmaps/<roadmap-slug>/content/<topic-slug>@<node-id>.md
-```
-
-Each markdown file is the content of a single topic on a roadmap. The node id in
-the file name is what links it to the topic, so please keep file names intact.
-Merged changes are synced to the website automatically.
-
-```bash
-git clone git@github.com:nilbuild/developer-roadmap.git --depth 1
-cd developer-roadmap
-```
-
-`scripts/` holds the sync tooling used by the maintainers, see
-[scripts/readme.md](./scripts/readme.md) for details.
-
-## Contribution
-
-> Have a look at [contribution docs](./contributing.md) for how to update any of the roadmaps
-
-- Add content to roadmaps
-- Add new roadmaps
-- Suggest changes to existing roadmaps
-- Discuss ideas in issues
-- Spread the word
-
-## Thanks to all contributors ❤
-
- <a href = "https://github.com/nilbuild/developer-roadmap/graphs/contributors">
-   <img src = "https://contrib.rocks/image?repo=nilbuild/developer-roadmap"/>
- </a>
-
-## License
-
-Have a look at the [license file](./license) for details
